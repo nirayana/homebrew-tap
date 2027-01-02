@@ -2,8 +2,8 @@
 class Nirayana < Formula
   desc "Planetary positions, chart angles, rise and set times, and eclipses"
   homepage "https://github.com/nirayana/nirayana"
-  url "https://github.com/nirayana/homebrew-tap/releases/download/1.2.0/1.2.0.tar.gz"
-  sha256 "cfc6b46d54a6dae31af5144c3f57616bb14aa5286c2fb5d82e83ebf1433c4c6a"
+  url "https://github.com/nirayana/homebrew-tap/releases/download/1.2.1/1.2.1.tar.gz"
+  sha256 "a71d70241746c41cbffb535fe75aa1a45790fb7a6c4294375b2557bbca0a9b25"
   license all_of: ["MIT", "BSD-3-Clause", "CC-BY-4.0"]
 
   uses_from_macos "swift" => :build
